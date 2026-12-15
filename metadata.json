@@ -1,0 +1,10 @@
+{
+  "name": "chilish",영어와 중국어를 귀여운 파란 부엉이 마스코트와 함께 쉽고 재미있게 배우는 무료 언어 학습 플랫폼
+  "description": "",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
